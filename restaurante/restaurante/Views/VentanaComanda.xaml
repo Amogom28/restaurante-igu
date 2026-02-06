@@ -1,0 +1,120 @@
+﻿<Window x:Class="restaurante.Views.VentanaComanda"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="VentanaComanda" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <GroupBox Header="Mesa" Grid.Row="0" Padding="10" Margin="0,0,0,10">
+            <TextBlock x:Name="txtInfoMesa" FontSize="12"/>
+        </GroupBox>
+
+        <GroupBox Header="Añadir Platos" Grid.Row="1" Padding="10" Margin="0,0,0,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="80"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Categoría:" 
+                           Grid.Column="0" 
+                           VerticalAlignment="Center"
+                           Margin="0,0,10,0"/>
+
+                <ComboBox x:Name="cmbCategoria" 
+                          Grid.Column="1"
+                          Height="25"
+                          SelectionChanged="CmbCategoria_SelectionChanged"/>
+
+                <TextBlock Text="Plato:" 
+                           Grid.Column="2" 
+                           VerticalAlignment="Center"
+                           Margin="10,0,10,0"/>
+
+                <ComboBox x:Name="cmbPlato" 
+                          Grid.Column="3"
+                          Width="200"
+                          Height="25"/>
+
+                <TextBlock Text="Cantidad:" 
+                           Grid.Column="4" 
+                           VerticalAlignment="Center"
+                           Margin="10,0,10,0"/>
+
+                <TextBox x:Name="txtCantidad" 
+                         Grid.Column="5"
+                         Width="50"
+                         Height="25"
+                         Text="1"
+                         VerticalContentAlignment="Center"/>
+
+                <Button Content="Añadir" 
+                        Grid.Column="6"
+                        Width="80"
+                        Height="25"
+                        Margin="10,0,0,0"
+                        Click="Anadir_Click"/>
+            </Grid>
+        </GroupBox>
+
+        <GroupBox Header="Platos en la Comanda" Grid.Row="2" Padding="10" Margin="0,0,0,10">
+            <Grid>
+                <DataGrid x:Name="dataGridComanda"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          SelectionMode="Single"
+                          GridLinesVisibility="All">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Plato" 
+                                          Binding="{Binding Plato.Nombre}" 
+                                          Width="*"/>
+                        <DataGridTextColumn Header="Categoría" 
+                                          Binding="{Binding Plato.Categoria}" 
+                                          Width="150"/>
+                        <DataGridTextColumn Header="Cantidad" 
+                                          Binding="{Binding Cantidad}" 
+                                          Width="100"/>
+                        <DataGridTemplateColumn Header="Acciones" Width="100">
+                            <DataGridTemplateColumn.CellTemplate>
+                                <DataTemplate>
+                                    <Button Content="Eliminar" 
+                                            Click="Eliminar_Click"
+                                            Tag="{Binding}"/>
+                                </DataTemplate>
+                            </DataGridTemplateColumn.CellTemplate>
+                        </DataGridTemplateColumn>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </GroupBox>
+
+        <StackPanel Grid.Row="3" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Right">
+            <TextBlock x:Name="txtTotalPlatos" 
+                       VerticalAlignment="Center"
+                       Margin="0,0,20,0"
+                       FontWeight="Bold"/>
+            <Button Content="Guardar y Cerrar" 
+                    Width="120" 
+                    Height="30"
+                    Click="Guardar_Click"
+                    Margin="0,0,10,0"/>
+            <Button Content="Cancelar" 
+                    Width="80" 
+                    Height="30"
+                    Click="Cancelar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

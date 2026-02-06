@@ -1,0 +1,80 @@
+﻿<Window x:Class="restaurante.Views.VentanaCambioEstado"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:restaurante.Views"
+        mc:Ignorable="d"
+        Title="Cambiar Estado de Mesa" 
+        Height="350" Width="450"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="CanResize">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <Grid Margin="15">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+
+            <GroupBox Header="Estado Actual" Grid.Row="0" Padding="10" Margin="0,0,0,10">
+                <StackPanel>
+                    <TextBlock x:Name="txtInfo" TextWrapping="Wrap"/>
+                </StackPanel>
+            </GroupBox>
+
+            <GroupBox Header="Nuevo Estado" Grid.Row="1" Padding="10" Margin="0,0,0,10">
+                <ComboBox x:Name="cmbEstado" 
+                          SelectionChanged="CmbEstado_SelectionChanged"
+                          Height="25"/>
+            </GroupBox>
+
+            <GroupBox Header="Número de Comensales" 
+                      Grid.Row="2" 
+                      Padding="10" 
+                      Margin="0,0,0,10"
+                      x:Name="grpComensales"
+                      Visibility="Collapsed">
+                <StackPanel>
+                    <TextBlock Text="Indique el número de comensales:" Margin="0,0,0,5"/>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBox x:Name="txtComensales" 
+                                 Width="80" 
+                                 Height="25"
+                                 VerticalContentAlignment="Center"
+                                 Text="1"/>
+                        <TextBlock x:Name="txtMaxComensales" 
+                                   Margin="10,0,0,0"
+                                   VerticalAlignment="Center"/>
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+
+            <TextBlock x:Name="txtAdvertencia" 
+                       Grid.Row="3"
+                       Foreground="Red" 
+                       TextWrapping="Wrap"
+                       Margin="0,0,0,10"
+                       Visibility="Collapsed"/>
+
+            <StackPanel Grid.Row="5" 
+                        Orientation="Horizontal" 
+                        HorizontalAlignment="Right">
+                <Button Content="Aceptar" 
+                        Width="80" 
+                        Height="30"
+                        Click="Aceptar_Click"
+                        Margin="0,0,10,0"/>
+                <Button Content="Cancelar" 
+                        Width="80" 
+                        Height="30"
+                        Click="Cancelar_Click"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Window>

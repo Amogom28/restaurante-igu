@@ -1,0 +1,61 @@
+﻿<Window x:Class="restaurante.Views.VentanaSecundaria"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:restaurante.Views"
+        mc:Ignorable="d"
+        Title="Gestión de Mesas y Comandas" 
+        Height="600" Width="900"
+        Loaded="Window_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <GroupBox Header="Listado de Mesas" Grid.Row="0" Margin="10">
+            <DataGrid x:Name="dataGridMesas"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      SelectionChanged="DataGridMesas_SelectionChanged"
+                      CanUserResizeColumns="True"
+                      GridLinesVisibility="All">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                    <DataGridTextColumn Header="Capacidad Máx." Binding="{Binding MaxComensales}" Width="120"/>
+                    <DataGridTextColumn Header="Estado" Binding="{Binding EstadoTexto}" Width="150"/>
+                    <DataGridTextColumn Header="Comensales" Binding="{Binding ComensalesActuales}" Width="100"/>
+                    <DataGridTextColumn Header="Platos" Binding="{Binding NumeroPlatos}" Width="80"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </GroupBox>
+
+        <!-- TABLA DE COMANDA -->
+        <GroupBox Header="Comanda de la Mesa Seleccionada" Grid.Row="1" Margin="10">
+            <Grid>
+                <DataGrid x:Name="dataGridComanda"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          SelectionMode="Single"
+                          CanUserResizeColumns="True"
+                          GridLinesVisibility="All">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Plato" Binding="{Binding Plato.Nombre}" Width="*"/>
+                        <DataGridTextColumn Header="Categoría" Binding="{Binding Plato.Categoria}" Width="150"/>
+                        <DataGridTextColumn Header="Cantidad" Binding="{Binding Cantidad}" Width="100"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+
+                <TextBlock x:Name="txtSinComanda" 
+                           Text="Seleccione una mesa ocupada con comanda" 
+                           FontSize="14" 
+                           Foreground="Gray"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           Visibility="Collapsed"/>
+            </Grid>
+        </GroupBox>
+    </Grid>
+</Window>

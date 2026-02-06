@@ -1,0 +1,120 @@
+﻿<Window x:Class="restaurante.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:restaurante"
+        mc:Ignorable="d"
+        Title="Gestión de Restaurante" 
+        Height="700" Width="1000"
+        Loaded="Window_Loaded">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Menu Grid.Row="0">
+            <MenuItem Header="Sesión">
+                <MenuItem Header="Iniciar Nueva Sesión" Click="IniciarNuevaSesion_Click"/>
+                <Separator/>
+                <MenuItem Header="Salir" Click="Salir_Click"/>
+            </MenuItem>
+            <MenuItem Header="Ventanas">
+                <MenuItem Header="Abrir Ventana de Gestión" Click="AbrirVentanaSecundaria_Click"/>
+            </MenuItem>
+        </Menu>
+
+        <TabControl Grid.Row="1" x:Name="tabControl" SelectionChanged="TabControl_SelectionChanged">
+
+
+            <TabItem Header="Sala del Restaurante">
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
+
+                   
+                    <ScrollViewer x:Name="scrollMain" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+                        <Canvas x:Name="canvasRestaurante"
+                                x:FieldModifier="internal"
+                                Width="{Binding LogicalWidth}"
+                                Height="{Binding LogicalHeight}"
+                                Background="Transparent"
+                                MouseDown="CanvasSala_MouseDown"/>
+                    </ScrollViewer>
+
+                    <Border Grid.Row="1" 
+                            Background="LightSteelBlue" 
+                            Padding="10"
+                            BorderBrush="SteelBlue"
+                            BorderThickness="0,2,0,0">
+                        <StackPanel x:Name="panelInfoMesa">
+                            <TextBlock x:Name="txtMesaSeleccionada" 
+                                       Text="No hay mesa seleccionada" 
+                                       FontSize="14" 
+                                       FontWeight="Bold"/>
+                            <StackPanel x:Name="panelDetallesMesa" 
+                                        Visibility="Collapsed" 
+                                        Margin="0,5,0,0">
+                                <TextBlock x:Name="txtDetallesMesa" FontSize="12"/>
+                                <StackPanel Orientation="Horizontal" Margin="0,5,0,0">
+                                    <Button Content="Cambiar Estado" 
+                                            Click="CambiarEstado_Click" 
+                                            Margin="0,0,5,0" 
+                                            Padding="10,3"/>
+                                    <Button Content="Gestionar Comanda" 
+                                            Click="GestionarComanda_Click" 
+                                            Padding="10,3"
+                                            x:Name="btnGestionarComanda"/>
+                                </StackPanel>
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </TabItem>
+
+            <!-- TAB 2: GRÁFICO GENERAL (Total platos por mesa) -->
+            <TabItem Header="Estadísticas Generales">
+                <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                    <Canvas x:Name="canvasGraficoGeneral"
+                            x:FieldModifier="internal"
+                            Background="White" 
+                            Width="800" 
+                            Height="500"/>
+                </ScrollViewer>
+            </TabItem>
+
+            <!-- TAB 3: GRÁFICO POR MESA -->
+            <TabItem Header="Estadísticas por Mesa">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="8">
+                        <TextBlock Text="Seleccionar mesa:" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                        <ComboBox x:Name="cmbMesasGrafico"
+                                  x:FieldModifier="internal"
+                                  Width="120"
+                                  DisplayMemberPath="Id"
+                                  SelectionChanged="CmbMesasGrafico_SelectionChanged"/>
+                        <Button Content="Ver historial" Margin="12,0,0,0" Click="VerHistorial_Click"/>
+                    </StackPanel>
+
+                    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                        <Canvas x:Name="canvasGraficoPorMesa"
+                                x:FieldModifier="internal"
+                                Background="White" 
+                                Width="800" 
+                                Height="500"/>
+                    </ScrollViewer>
+                </StackPanel>
+            </TabItem>
+        </TabControl>
+
+        <StatusBar Grid.Row="2">
+            <StatusBarItem>
+                <TextBlock x:Name="txtBarraEstado" x:FieldModifier="internal" Text="Listo"/>
+            </StatusBarItem>
+        </StatusBar>
+    </Grid>
+</Window>

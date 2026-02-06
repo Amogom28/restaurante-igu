@@ -1,0 +1,226 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanacambioestado.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanacambioestado.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanacomanda.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanacomanda.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|c:\\users\\hecto\\desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanaconfiguracionmenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanaconfiguracionmenu.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|c:\\users\\hecto\\desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanaconfiguracionmesas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanaconfiguracionmesas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanagestioncomanda.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanagestioncomanda.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanahistorialcomandas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanahistorialcomandas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|c:\\users\\hecto\\desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanaopcionesinicio.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanaopcionesinicio.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|c:\\users\\hecto\\desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanasecundaria.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanasecundaria.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|c:\\users\\hecto\\desktop\\restaurante-igu\\restaurante\\restaurante\\views\\ventanasecundaria.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\views\\ventanasecundaria.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|c:\\users\\hecto\\desktop\\restaurante-igu\\restaurante\\restaurante\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6684E663-B735-487F-8779-9561859F4EAA}|restaurante\\restaurante.csproj|solutionrelative:restaurante\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VentanaConfiguracionMenu.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaConfiguracionMenu.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaConfiguracionMenu.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaConfiguracionMenu.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaConfiguracionMenu.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:55:38.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VentanaConfiguracionMesas.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaConfiguracionMesas.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaConfiguracionMesas.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaConfiguracionMesas.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaConfiguracionMesas.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:55:35.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VentanaOpcionesInicio.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaOpcionesInicio.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaOpcionesInicio.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaOpcionesInicio.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaOpcionesInicio.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:55:24.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VentanaComanda.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaComanda.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaComanda.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaComanda.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaComanda.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:42:08.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VentanaCambioEstado.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaCambioEstado.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaCambioEstado.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaCambioEstado.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaCambioEstado.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:42:02.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentanaSecundaria.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaSecundaria.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaSecundaria.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaSecundaria.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaSecundaria.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:55:17.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\App.config",
+              "RelativeDocumentMoniker": "restaurante\\App.config",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\App.config",
+              "RelativeToolTip": "restaurante\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-06T11:42:49.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "VentanaSecundaria.xaml",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaSecundaria.xaml",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaSecundaria.xaml",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaSecundaria.xaml",
+              "RelativeToolTip": "restaurante\\Views\\VentanaSecundaria.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T11:55:13.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VentanaHistorialComandas.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaHistorialComandas.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaHistorialComandas.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaHistorialComandas.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaHistorialComandas.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:42:35.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VentanaGestionComanda.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaGestionComanda.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\Views\\VentanaGestionComanda.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\Views\\VentanaGestionComanda.xaml.cs",
+              "RelativeToolTip": "restaurante\\Views\\VentanaGestionComanda.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:42:29.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "restaurante\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\MainWindow.xaml",
+              "RelativeToolTip": "restaurante\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T11:49:46.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "restaurante\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\hecto\\Desktop\\restaurante-igu\\restaurante\\restaurante\\MainWindow.xaml.cs",
+              "RelativeToolTip": "restaurante\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAJQBAAAAAAAAAAAkwLEBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T11:41:29.566Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
